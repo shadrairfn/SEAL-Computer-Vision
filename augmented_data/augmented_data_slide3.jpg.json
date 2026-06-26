@@ -1,0 +1,352 @@
+[
+    {
+        "bbox": [
+            [
+                401,
+                313
+            ],
+            [
+                3064,
+                313
+            ],
+            [
+                3064,
+                646
+            ],
+            [
+                401,
+                646
+            ]
+        ],
+        "text": "Tentang Perusahaan",
+        "color": "#00629b",
+        "weight": "bold",
+        "font_size": "48px",
+        "confidence": 0.9966589963688814
+    },
+    {
+        "bbox": [
+            [
+                4598,
+                280
+            ],
+            [
+                5247,
+                280
+            ],
+            [
+                5247,
+                633
+            ],
+            [
+                4598,
+                633
+            ]
+        ],
+        "text": "Qfpis",
+        "color": "#00629b",
+        "weight": "bold",
+        "font_size": "42px",
+        "confidence": 0.553765211766238
+    },
+    {
+        "bbox": [
+            [
+                4999,
+                543
+            ],
+            [
+                5315,
+                543
+            ],
+            [
+                5315,
+                586
+            ],
+            [
+                4999,
+                586
+            ]
+        ],
+        "text": "Pofile [Ncye Vudiu",
+        "color": "#00629b",
+        "weight": "normal",
+        "font_size": "12px",
+        "confidence": 0.09442268780562034
+    },
+    {
+        "bbox": [
+            [
+                582,
+                1751
+            ],
+            [
+                1751,
+                1751
+            ],
+            [
+                1751,
+                1912
+            ],
+            [
+                582,
+                1912
+            ]
+        ],
+        "text": "Berdiri 19 Juli 2011",
+        "color": "#ffffff",
+        "weight": "normal",
+        "font_size": "26px",
+        "confidence": 0.8134902357364312
+    },
+    {
+        "bbox": [
+            [
+                2269,
+                1754
+            ],
+            [
+                3464,
+                1754
+            ],
+            [
+                3464,
+                1936
+            ],
+            [
+                2269,
+                1936
+            ]
+        ],
+        "text": "Mengintegrasikan",
+        "color": "#ffffff",
+        "weight": "normal",
+        "font_size": "26px",
+        "confidence": 0.7361472712319257
+    },
+    {
+        "bbox": [
+            [
+                4006,
+                1753
+            ],
+            [
+                5116,
+                1753
+            ],
+            [
+                5116,
+                1946
+            ],
+            [
+                4006,
+                1946
+            ]
+        ],
+        "text": "Tim 41 karyawan",
+        "color": "#ffffff",
+        "weight": "normal",
+        "font_size": "26px",
+        "confidence": 0.9180967842404614
+    },
+    {
+        "bbox": [
+            [
+                543,
+                1906
+            ],
+            [
+                1791,
+                1906
+            ],
+            [
+                1791,
+                2104
+            ],
+            [
+                543,
+                2104
+            ]
+        ],
+        "text": "di Malang; sebagai",
+        "color": "#ffffff",
+        "weight": "normal",
+        "font_size": "26px",
+        "confidence": 0.7406151047853459
+    },
+    {
+        "bbox": [
+            [
+                2301,
+                1909
+            ],
+            [
+                3419,
+                1909
+            ],
+            [
+                3419,
+                2095
+            ],
+            [
+                2301,
+                2095
+            ]
+        ],
+        "text": "desain; riset; dan",
+        "color": "#ffffff",
+        "weight": "normal",
+        "font_size": "26px",
+        "confidence": 0.6382674981244403
+    },
+    {
+        "bbox": [
+            [
+                3891,
+                1890
+            ],
+            [
+                5223,
+                1890
+            ],
+            [
+                5223,
+                2108
+            ],
+            [
+                3891,
+                2108
+            ]
+        ],
+        "text": "profesional muda di",
+        "color": "#ffffff",
+        "weight": "normal",
+        "font_size": "26px",
+        "confidence": 0.9964930805212789
+    },
+    {
+        "bbox": [
+            [
+                614,
+                2063
+            ],
+            [
+                1726,
+                2063
+            ],
+            [
+                1726,
+                2270
+            ],
+            [
+                614,
+                2270
+            ]
+        ],
+        "text": "PT Link Apisindo",
+        "color": "#ffffff",
+        "weight": "normal",
+        "font_size": "26px",
+        "confidence": 0.9921915308497442
+    },
+    {
+        "bbox": [
+            [
+                2202,
+                2074
+            ],
+            [
+                3518,
+                2074
+            ],
+            [
+                3518,
+                2259
+            ],
+            [
+                2202,
+                2259
+            ]
+        ],
+        "text": "teknologi mutakhir.",
+        "color": "#ffffff",
+        "weight": "normal",
+        "font_size": "26px",
+        "confidence": 0.8934384552588274
+    },
+    {
+        "bbox": [
+            [
+                4083,
+                2074
+            ],
+            [
+                5036,
+                2074
+            ],
+            [
+                5036,
+                2256
+            ],
+            [
+                4083,
+                2256
+            ]
+        ],
+        "text": "IT, desain; dan",
+        "color": "#ffffff",
+        "weight": "normal",
+        "font_size": "26px",
+        "confidence": 0.7837570780871007
+    },
+    {
+        "bbox": [
+            [
+                945,
+                2244
+            ],
+            [
+                1397,
+                2244
+            ],
+            [
+                1397,
+                2400
+            ],
+            [
+                945,
+                2400
+            ]
+        ],
+        "text": "Media.",
+        "color": "#ffffff",
+        "weight": "normal",
+        "font_size": "26px",
+        "confidence": 0.9973300573958138
+    },
+    {
+        "bbox": [
+            [
+                4205,
+                2248
+            ],
+            [
+                4919,
+                2248
+            ],
+            [
+                4919,
+                2424
+            ],
+            [
+                4205,
+                2424
+            ]
+        ],
+        "text": "videografi.",
+        "color": "#ffffff",
+        "weight": "normal",
+        "font_size": "26px",
+        "confidence": 0.997475893108737
+    }
+]

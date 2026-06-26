@@ -1,0 +1,477 @@
+[
+    {
+        "bbox": [
+            [
+                296,
+                231
+            ],
+            [
+                3252,
+                231
+            ],
+            [
+                3252,
+                499
+            ],
+            [
+                296,
+                499
+            ]
+        ],
+        "text": "Ekosistem Inovasi Terintegrasi",
+        "color": "#0e7490",
+        "weight": "bold",
+        "font_size": "48px",
+        "confidence": 0.6879015944249606
+    },
+    {
+        "bbox": [
+            [
+                4814,
+                151
+            ],
+            [
+                5434,
+                151
+            ],
+            [
+                5434,
+                493
+            ],
+            [
+                4814,
+                493
+            ]
+        ],
+        "text": "Qfpis",
+        "color": "#0e7490",
+        "weight": "bold",
+        "font_size": "36px",
+        "confidence": 0.6377908921109383
+    },
+    {
+        "bbox": [
+            [
+                5284,
+                409
+            ],
+            [
+                5514,
+                409
+            ],
+            [
+                5514,
+                458
+            ],
+            [
+                5284,
+                458
+            ]
+        ],
+        "text": "imoqu studfio",
+        "color": "#0e7490",
+        "weight": "normal",
+        "font_size": "12px",
+        "confidence": 0.29670235787751553
+    },
+    {
+        "bbox": [
+            [
+                1688,
+                1200
+            ],
+            [
+                2186,
+                1200
+            ],
+            [
+                2186,
+                1312
+            ],
+            [
+                1688,
+                1312
+            ]
+        ],
+        "text": "Research",
+        "color": "#ffffff",
+        "weight": "bold",
+        "font_size": "24px",
+        "confidence": 0.9999710449414346
+    },
+    {
+        "bbox": [
+            [
+                3606,
+                1187
+            ],
+            [
+                3995,
+                1187
+            ],
+            [
+                3995,
+                1303
+            ],
+            [
+                3606,
+                1303
+            ]
+        ],
+        "text": "Human",
+        "color": "#ffffff",
+        "weight": "bold",
+        "font_size": "24px",
+        "confidence": 0.9995415575777992
+    },
+    {
+        "bbox": [
+            [
+                1746,
+                1312
+            ],
+            [
+                2128,
+                1312
+            ],
+            [
+                2128,
+                1448
+            ],
+            [
+                1746,
+                1448
+            ]
+        ],
+        "text": "Center",
+        "color": "#ffffff",
+        "weight": "bold",
+        "font_size": "24px",
+        "confidence": 0.9997348289306649
+    },
+    {
+        "bbox": [
+            [
+                2502,
+                1285
+            ],
+            [
+                3240,
+                1285
+            ],
+            [
+                3240,
+                1425
+            ],
+            [
+                2502,
+                1425
+            ]
+        ],
+        "text": "Filosofi Sarang",
+        "color": "#ffffff",
+        "weight": "bold",
+        "font_size": "22px",
+        "confidence": 0.9999489044652162
+    },
+    {
+        "bbox": [
+            [
+                3552,
+                1308
+            ],
+            [
+                4045,
+                1308
+            ],
+            [
+                4045,
+                1420
+            ],
+            [
+                3552,
+                1420
+            ]
+        ],
+        "text": "Resource",
+        "color": "#ffffff",
+        "weight": "bold",
+        "font_size": "24px",
+        "confidence": 0.9600618261264474
+    },
+    {
+        "bbox": [
+            [
+                2704,
+                1398
+            ],
+            [
+                3025,
+                1398
+            ],
+            [
+                3025,
+                1515
+            ],
+            [
+                2704,
+                1515
+            ]
+        ],
+        "text": "Lebah",
+        "color": "#ffffff",
+        "weight": "bold",
+        "font_size": "22px",
+        "confidence": 0.9518908777683313
+    },
+    {
+        "bbox": [
+            [
+                2450,
+                1504
+            ],
+            [
+                3282,
+                1504
+            ],
+            [
+                3282,
+                1650
+            ],
+            [
+                2450,
+                1650
+            ]
+        ],
+        "text": "menghubungkan",
+        "color": "#ffffff",
+        "weight": "normal",
+        "font_size": "18px",
+        "confidence": 0.9999598281618424
+    },
+    {
+        "bbox": [
+            [
+                2305,
+                1613
+            ],
+            [
+                3429,
+                1613
+            ],
+            [
+                3429,
+                1753
+            ],
+            [
+                2305,
+                1753
+            ]
+        ],
+        "text": "riset, talenta; teknologi",
+        "color": "#ffffff",
+        "weight": "normal",
+        "font_size": "18px",
+        "confidence": 0.7448202822244009
+    },
+    {
+        "bbox": [
+            [
+                2436,
+                1729
+            ],
+            [
+                3290,
+                1729
+            ],
+            [
+                3290,
+                1869
+            ],
+            [
+                2436,
+                1869
+            ]
+        ],
+        "text": "dan pasar secara",
+        "color": "#ffffff",
+        "weight": "normal",
+        "font_size": "18px",
+        "confidence": 0.9385452771251255
+    },
+    {
+        "bbox": [
+            [
+                2619,
+                1841
+            ],
+            [
+                3114,
+                1841
+            ],
+            [
+                3114,
+                1958
+            ],
+            [
+                2619,
+                1958
+            ]
+        ],
+        "text": "harmonis.",
+        "color": "#ffffff",
+        "weight": "normal",
+        "font_size": "18px",
+        "confidence": 0.9891532442297817
+    },
+    {
+        "bbox": [
+            [
+                1594,
+                2186
+            ],
+            [
+                2307,
+                2186
+            ],
+            [
+                2307,
+                2302
+            ],
+            [
+                1594,
+                2302
+            ]
+        ],
+        "text": "Partner lintas",
+        "color": "#ffffff",
+        "weight": "bold",
+        "font_size": "24px",
+        "confidence": 0.9424031538336601
+    },
+    {
+        "bbox": [
+            [
+                3574,
+                2248
+            ],
+            [
+                4027,
+                2248
+            ],
+            [
+                4027,
+                2360
+            ],
+            [
+                3574,
+                2360
+            ]
+        ],
+        "text": "Services",
+        "color": "#ffffff",
+        "weight": "bold",
+        "font_size": "24px",
+        "confidence": 0.7990319168462227
+    },
+    {
+        "bbox": [
+            [
+                1773,
+                2311
+            ],
+            [
+                2123,
+                2311
+            ],
+            [
+                2123,
+                2423
+            ],
+            [
+                1773,
+                2423
+            ]
+        ],
+        "text": "sektor",
+        "color": "#ffffff",
+        "weight": "bold",
+        "font_size": "24px",
+        "confidence": 0.999927534263765
+    },
+    {
+        "bbox": [
+            [
+                1128,
+                2732
+            ],
+            [
+                4614,
+                2732
+            ],
+            [
+                4614,
+                2908
+            ],
+            [
+                1128,
+                2908
+            ]
+        ],
+        "text": "Kolaborasi strategis dengan pemerintah; industri, akademisi,",
+        "color": "#1f2937",
+        "weight": "bold",
+        "font_size": "28px",
+        "confidence": 0.5982972446682868
+    },
+    {
+        "bbox": [
+            [
+                1702,
+                2875
+            ],
+            [
+                4031,
+                2875
+            ],
+            [
+                4031,
+                3039
+            ],
+            [
+                1702,
+                3039
+            ]
+        ],
+        "text": "dan startup untuk inovasi berkelanjutan:",
+        "color": "#1f2937",
+        "weight": "bold",
+        "font_size": "28px",
+        "confidence": 0.8311591311734164
+    },
+    {
+        "bbox": [
+            [
+                5168.143,
+                413.357
+            ],
+            [
+                5284.57,
+                404.973
+            ],
+            [
+                5285.856,
+                447.642
+            ],
+            [
+                5169.429,
+                456.026
+            ]
+        ],
+        "text": "Prolie",
+        "color": "#0e7490",
+        "weight": "normal",
+        "font_size": "12px",
+        "confidence": 0.2674695242954847
+    }
+]

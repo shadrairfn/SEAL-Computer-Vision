@@ -1,0 +1,177 @@
+[
+    {
+        "bbox": [
+            [
+                300,
+                210
+            ],
+            [
+                1558,
+                210
+            ],
+            [
+                1558,
+                369
+            ],
+            [
+                300,
+                369
+            ]
+        ],
+        "text": "Profile Image Studio",
+        "color": "#60a5fa",
+        "weight": "normal",
+        "font_size": "24px",
+        "confidence": 0.9555276956256753
+    },
+    {
+        "bbox": [
+            [
+                4908,
+                124
+            ],
+            [
+                5522,
+                124
+            ],
+            [
+                5522,
+                462
+            ],
+            [
+                4908,
+                462
+            ]
+        ],
+        "text": "Ofpis",
+        "color": "#38bdf8",
+        "weight": "bold",
+        "font_size": "56px",
+        "confidence": 0.6370785538813262
+    },
+    {
+        "bbox": [
+            [
+                5259,
+                378
+            ],
+            [
+                5571,
+                378
+            ],
+            [
+                5571,
+                422
+            ],
+            [
+                5259,
+                422
+            ]
+        ],
+        "text": "proll\u0142o(nac at140",
+        "color": "#cbd5e1",
+        "weight": "normal",
+        "font_size": "10px",
+        "confidence": 0.014174879975492344
+    },
+    {
+        "bbox": [
+            [
+                295,
+                985
+            ],
+            [
+                2755,
+                985
+            ],
+            [
+                2755,
+                1425
+            ],
+            [
+                295,
+                1425
+            ]
+        ],
+        "text": "Profile Image",
+        "color": "#38bdf8",
+        "weight": "bold",
+        "font_size": "110px",
+        "confidence": 0.9989774751988937
+    },
+    {
+        "bbox": [
+            [
+                298,
+                1377
+            ],
+            [
+                1462,
+                1377
+            ],
+            [
+                1462,
+                1731
+            ],
+            [
+                298,
+                1731
+            ]
+        ],
+        "text": "Studio",
+        "color": "#38bdf8",
+        "weight": "bold",
+        "font_size": "110px",
+        "confidence": 0.9999308436716631
+    },
+    {
+        "bbox": [
+            [
+                303,
+                1821
+            ],
+            [
+                2569,
+                1821
+            ],
+            [
+                2569,
+                2003
+            ],
+            [
+                303,
+                2003
+            ]
+        ],
+        "text": "Mari Memungkinkan Transformasi",
+        "color": "#f8fafc",
+        "weight": "bold",
+        "font_size": "42px",
+        "confidence": 0.8704032373581118
+    },
+    {
+        "bbox": [
+            [
+                298,
+                1982
+            ],
+            [
+                1768,
+                1982
+            ],
+            [
+                1768,
+                2165
+            ],
+            [
+                298,
+                2165
+            ]
+        ],
+        "text": "Digital Bersama Kami",
+        "color": "#f8fafc",
+        "weight": "bold",
+        "font_size": "42px",
+        "confidence": 0.8380229309495466
+    }
+]

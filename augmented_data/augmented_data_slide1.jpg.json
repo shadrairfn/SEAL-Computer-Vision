@@ -1,0 +1,602 @@
+[
+    {
+        "bbox": [
+            [
+                305,
+                237
+            ],
+            [
+                2922,
+                237
+            ],
+            [
+                2922,
+                501
+            ],
+            [
+                305,
+                501
+            ]
+        ],
+        "text": "Portofolio Layanan Utama",
+        "color": "#075c91",
+        "weight": "bold",
+        "font_size": "42px",
+        "confidence": 0.8019027613944874
+    },
+    {
+        "bbox": [
+            [
+                4776,
+                131
+            ],
+            [
+                5477,
+                131
+            ],
+            [
+                5477,
+                500
+            ],
+            [
+                4776,
+                500
+            ]
+        ],
+        "text": "Qfois",
+        "color": "#075c91",
+        "weight": "bold",
+        "font_size": "32px",
+        "confidence": 0.554370480633811
+    },
+    {
+        "bbox": [
+            [
+                5186,
+                414
+            ],
+            [
+                5532,
+                414
+            ],
+            [
+                5532,
+                465
+            ],
+            [
+                5186,
+                465
+            ]
+        ],
+        "text": "Profile URoge s v8l0",
+        "color": "#075c91",
+        "weight": "normal",
+        "font_size": "12px",
+        "confidence": 0.11390704323241102
+    },
+    {
+        "bbox": [
+            [
+                580,
+                759
+            ],
+            [
+                1834,
+                759
+            ],
+            [
+                1834,
+                942
+            ],
+            [
+                580,
+                942
+            ]
+        ],
+        "text": "Talent Development",
+        "color": "#ffffff",
+        "weight": "bold",
+        "font_size": "32px",
+        "confidence": 0.9940335626564543
+    },
+    {
+        "bbox": [
+            [
+                2394,
+                737
+            ],
+            [
+                3337,
+                737
+            ],
+            [
+                3337,
+                942
+            ],
+            [
+                2394,
+                942
+            ]
+        ],
+        "text": "Cyber Security",
+        "color": "#ffffff",
+        "weight": "bold",
+        "font_size": "32px",
+        "confidence": 0.9996692516126087
+    },
+    {
+        "bbox": [
+            [
+                3984,
+                747
+            ],
+            [
+                5079,
+                747
+            ],
+            [
+                5079,
+                939
+            ],
+            [
+                3984,
+                939
+            ]
+        ],
+        "text": "Cloud Computing",
+        "color": "#ffffff",
+        "weight": "bold",
+        "font_size": "32px",
+        "confidence": 0.7209348641997637
+    },
+    {
+        "bbox": [
+            [
+                126,
+                1480
+            ],
+            [
+                258,
+                1480
+            ],
+            [
+                258,
+                1547
+            ],
+            [
+                126,
+                1547
+            ]
+        ],
+        "text": "Dala",
+        "color": "#cbd5e1",
+        "weight": "normal",
+        "font_size": "14px",
+        "confidence": 0.5824397206306458
+    },
+    {
+        "bbox": [
+            [
+                130,
+                1743
+            ],
+            [
+                254,
+                1743
+            ],
+            [
+                254,
+                1800
+            ],
+            [
+                130,
+                1800
+            ]
+        ],
+        "text": "Doli",
+        "color": "#cbd5e1",
+        "weight": "normal",
+        "font_size": "14px",
+        "confidence": 0.23965829610824585
+    },
+    {
+        "bbox": [
+            [
+                777,
+                1909
+            ],
+            [
+                1641,
+                1909
+            ],
+            [
+                1641,
+                2104
+            ],
+            [
+                777,
+                2104
+            ]
+        ],
+        "text": "Program SEAL,",
+        "color": "#1a202c",
+        "weight": "normal",
+        "font_size": "22px",
+        "confidence": 0.9367234681444836
+    },
+    {
+        "bbox": [
+            [
+                2299,
+                1906
+            ],
+            [
+                3423,
+                1906
+            ],
+            [
+                3423,
+                2103
+            ],
+            [
+                2299,
+                2103
+            ]
+        ],
+        "text": "Penetration Testing,",
+        "color": "#1a202c",
+        "weight": "normal",
+        "font_size": "22px",
+        "confidence": 0.9259648389164029
+    },
+    {
+        "bbox": [
+            [
+                4025,
+                1928
+            ],
+            [
+                5041,
+                1928
+            ],
+            [
+                5041,
+                2067
+            ],
+            [
+                4025,
+                2067
+            ]
+        ],
+        "text": "Solusi end-to-end",
+        "color": "#1a202c",
+        "weight": "normal",
+        "font_size": "22px",
+        "confidence": 0.8763998920458915
+    },
+    {
+        "bbox": [
+            [
+                134,
+                2164
+            ],
+            [
+                263,
+                2164
+            ],
+            [
+                263,
+                2221
+            ],
+            [
+                134,
+                2221
+            ]
+        ],
+        "text": "User",
+        "color": "#cbd5e1",
+        "weight": "normal",
+        "font_size": "14px",
+        "confidence": 0.4717073142528534
+    },
+    {
+        "bbox": [
+            [
+                558,
+                2069
+            ],
+            [
+                1855,
+                2069
+            ],
+            [
+                1855,
+                2253
+            ],
+            [
+                558,
+                2253
+            ]
+        ],
+        "text": "Talenesia; dan Magang",
+        "color": "#1a202c",
+        "weight": "normal",
+        "font_size": "22px",
+        "confidence": 0.8995023983568797
+    },
+    {
+        "bbox": [
+            [
+                2335,
+                2056
+            ],
+            [
+                3397,
+                2056
+            ],
+            [
+                3397,
+                2245
+            ],
+            [
+                2335,
+                2245
+            ]
+        ],
+        "text": "Security Operation",
+        "color": "#1a202c",
+        "weight": "normal",
+        "font_size": "22px",
+        "confidence": 0.8952948199832456
+    },
+    {
+        "bbox": [
+            [
+                3981,
+                2069
+            ],
+            [
+                5085,
+                2069
+            ],
+            [
+                5085,
+                2240
+            ],
+            [
+                3981,
+                2240
+            ]
+        ],
+        "text": "transformasi digital",
+        "color": "#1a202c",
+        "weight": "normal",
+        "font_size": "22px",
+        "confidence": 0.7424696075442195
+    },
+    {
+        "bbox": [
+            [
+                620,
+                2224
+            ],
+            [
+                1798,
+                2224
+            ],
+            [
+                1798,
+                2362
+            ],
+            [
+                620,
+                2362
+            ]
+        ],
+        "text": "Hub Kemnaker untuk",
+        "color": "#1a202c",
+        "weight": "normal",
+        "font_size": "22px",
+        "confidence": 0.8864995637990425
+    },
+    {
+        "bbox": [
+            [
+                2342,
+                2216
+            ],
+            [
+                3396,
+                2216
+            ],
+            [
+                3396,
+                2388
+            ],
+            [
+                2342,
+                2388
+            ]
+        ],
+        "text": "Center, dan Digital",
+        "color": "#1a202c",
+        "weight": "normal",
+        "font_size": "22px",
+        "confidence": 0.9014337003204627
+    },
+    {
+        "bbox": [
+            [
+                4108,
+                2226
+            ],
+            [
+                4963,
+                2226
+            ],
+            [
+                4963,
+                2387
+            ],
+            [
+                4108,
+                2387
+            ]
+        ],
+        "text": "untuk berbagai",
+        "color": "#1a202c",
+        "weight": "normal",
+        "font_size": "22px",
+        "confidence": 0.8575075446413819
+    },
+    {
+        "bbox": [
+            [
+                755,
+                2370
+            ],
+            [
+                1649,
+                2370
+            ],
+            [
+                1649,
+                2540
+            ],
+            [
+                755,
+                2540
+            ]
+        ],
+        "text": "pengembangan",
+        "color": "#1a202c",
+        "weight": "normal",
+        "font_size": "22px",
+        "confidence": 0.6302550788288919
+    },
+    {
+        "bbox": [
+            [
+                2573,
+                2376
+            ],
+            [
+                3146,
+                2376
+            ],
+            [
+                3146,
+                2510
+            ],
+            [
+                2573,
+                2510
+            ]
+        ],
+        "text": "Forensics.",
+        "color": "#1a202c",
+        "weight": "normal",
+        "font_size": "22px",
+        "confidence": 0.9825032760036645
+    },
+    {
+        "bbox": [
+            [
+                4110,
+                2376
+            ],
+            [
+                4961,
+                2376
+            ],
+            [
+                4961,
+                2510
+            ],
+            [
+                4110,
+                2510
+            ]
+        ],
+        "text": "sektor industri.",
+        "color": "#1a202c",
+        "weight": "normal",
+        "font_size": "22px",
+        "confidence": 0.9409067660927042
+    },
+    {
+        "bbox": [
+            [
+                1003,
+                2522
+            ],
+            [
+                1388,
+                2522
+            ],
+            [
+                1388,
+                2682
+            ],
+            [
+                1003,
+                2682
+            ]
+        ],
+        "text": "digital.",
+        "color": "#1a202c",
+        "weight": "normal",
+        "font_size": "22px",
+        "confidence": 0.9597015490132216
+    },
+    {
+        "bbox": [
+            [
+                134.18,
+                1197.04
+            ],
+            [
+                352.96,
+                1235.33
+            ],
+            [
+                338.81,
+                1295.95
+            ],
+            [
+                120.03,
+                1257.66
+            ]
+        ],
+        "text": "ohunten",
+        "color": "#cbd5e1",
+        "weight": "normal",
+        "font_size": "12px",
+        "confidence": 0.04833816655815536
+    },
+    {
+        "bbox": [
+            [
+                135.04,
+                1265.05
+            ],
+            [
+                316.79,
+                1299.06
+            ],
+            [
+                297.95,
+                1376.94
+            ],
+            [
+                117.2,
+                1342.93
+            ]
+        ],
+        "text": "9266",
+        "color": "#cbd5e1",
+        "weight": "normal",
+        "font_size": "12px",
+        "confidence": 0.7183717489242554
+    }
+]
